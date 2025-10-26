@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="bancocadastroDataSet" targetNamespace="http://tempuri.org/bancocadastroDataSet.xsd" xmlns:mstns="http://tempuri.org/bancocadastroDataSet.xsd" xmlns="http://tempuri.org/bancocadastroDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="MySettings" AppSettingsPropertyName="bancocadastroConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="bancocadastroConnectionString (MySettings)" PropertyReference="ApplicationSettings.pedrologin.My.MySettings.GlobalReference.Default.bancocadastroConnectionString" Provider="System.Data.OleDb" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="tb_clientesTableAdapter" GeneratorDataComponentClassName="tb_clientesTableAdapter" Name="tb_clientes" UserDataComponentName="tb_clientesTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="bancocadastroConnectionString (MySettings)" DbObjectName="tb_clientes" DbObjectType="Table" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="true" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT cpf, nome, email, senha, admin FROM tb_clientes</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings />
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="bancocadastroDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="bancocadastroDataSet" msprop:Generator_DataSetName="bancocadastroDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="tb_clientes" msprop:Generator_RowEvHandlerName="tb_clientesRowChangeEventHandler" msprop:Generator_RowDeletedName="tb_clientesRowDeleted" msprop:Generator_RowDeletingName="tb_clientesRowDeleting" msprop:Generator_RowEvArgName="tb_clientesRowChangeEvent" msprop:Generator_TablePropName="tb_clientes" msprop:Generator_RowChangedName="tb_clientesRowChanged" msprop:Generator_RowChangingName="tb_clientesRowChanging" msprop:Generator_TableClassName="tb_clientesDataTable" msprop:Generator_RowClassName="tb_clientesRow" msprop:Generator_TableVarName="tabletb_clientes" msprop:Generator_UserTableName="tb_clientes">
+          <xs:complexType>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
